@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when referring to this formalization of Theorem 1.4."
+type: software
+title: "2d-nls-lean"
+authors:
+  - name: "2d-nls-lean contributors"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Mild probabilistic ill-posedness for the 2D periodic nonlinear Schrödinger equation with quadratic nonlinearity ū²"
+  authors:
+    - family-names: Fu
+      given-names: Hetian
