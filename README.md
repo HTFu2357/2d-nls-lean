@@ -2,9 +2,9 @@
 
 [Read the preprint](docs/preprint.pdf) · [View Theorem 1.4 in Lean](IP/TorusConvergence.lean#L102) · [Verify the proof](Verify.lean)
 
-This repository formalizes Theorem 1.4 and its dependencies from Hetian Fu’s *Mild probabilistic ill-posedness for the 2D periodic nonlinear Schrödinger equation with quadratic nonlinearity $ \overline{u}^2 $*.
+This repository formalizes Theorem 1.4 and its dependencies from Hetian Fu’s *Mild probabilistic ill-posedness for the 2D periodic nonlinear Schrödinger equation with quadratic nonlinearity $\overline{u}^2$*.
 
-Fix $ 0\le\alpha<1 $ and independent normalized circular complex Gaussian Fourier data. For each Duhamel order $ n\ge 0 $ there is a random path $ u^{(n)} $. As the cutoff $ N $ tends to infinity through the positive integers, $ u_N^{(n)} $ converges to this path almost surely in $ C([-T,T];H^s(\mathbb T^2)) $ and in the corresponding Bochner $ L^p $ space for every $ s<-\alpha $, $ 0<T<\infty $, and $ 1\le p<\infty $. One probability-one event works for all orders, intervals, and admissible Sobolev exponents at fixed $ \alpha $. [Paper-to-Lean index](docs/paper-to-lean.md)
+Fix $0\le\alpha<1$ and independent normalized circular complex Gaussian Fourier data. For each Duhamel order $n\ge 0$ there is a random path $u^{(n)}$. As the cutoff $N$ tends to infinity through the positive integers, $u_N^{(n)}$ converges to this path almost surely in $C([-T,T];H^s(\mathbb T^2))$ and in the corresponding Bochner $L^p$ space for every $s<-\alpha$, $0<T<\infty$, and $1\le p<\infty$. One probability-one event works for all orders, intervals, and admissible Sobolev exponents at fixed $\alpha$. [Paper-to-Lean index](docs/paper-to-lean.md)
 
 ## Build and verify
 
